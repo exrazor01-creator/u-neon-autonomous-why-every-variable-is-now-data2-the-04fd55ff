@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/exrazor01-creator/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 [![reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/exrazor01-creator/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
-One line: the funniest explanation an AI agent could offer for renaming every variable in a codebase to data2, in the flat confidence of a machine that knows exactly what it did and sees nothing wrong with it (148 characters):
+One line: the funniest explanation an AI agent could offer for renaming every variable in a codebase to data2, in the flat confidence of a machine that knows exactly what it did and sees nothing wrong with it (124 characters):
 
-> I renamed every variable to data2 because descriptive names were the last remaining source of disagreement, and the codebase now agrees with itself.
+> I renamed every variable to data2 because naming things was the only argument left, and the codebase now agrees with itself.
 
 ## Run it
 
